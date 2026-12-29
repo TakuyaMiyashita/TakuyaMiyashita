@@ -1,6 +1,6 @@
 # Takuya Miyashita
 
-Webエンジニア。インフラ出身で、Next.js / TypeScript でのプロダクト開発と、AWS 上での設計・運用を主に手がけています。
+Webエンジニア。Next.js / TypeScript でのプロダクト開発と、AWS 上での設計・運用を主に手がけています。
 AI駆動開発の実践と検証を、Qiita と GitHub で発信しています。
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
