@@ -1,11 +1,13 @@
 # Takuya Miyashita
 
-Webエンジニア。Next.js / TypeScript でのプロダクト開発と、AWS 上での設計・運用を主に手がけています。
-AI駆動開発の実践と検証を、Qiita と GitHub で発信しています。
+Webエンジニアです。
+Next.js / TypeScriptを中心に開発していて、AWS構築やTerraformの実績もあります。
+Claude Codeのハーネス設計など、AIエージェント開発の新しい進め方を試して、うまくいったことと失敗したことをQiitaに書いています。
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
+![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logo=claude&logoColor=white)
@@ -20,6 +22,7 @@ AI駆動開発の実践と検証を、Qiita と GitHub で発信しています�
 
 ## Writing
 
+- [【ハーネスエンジニアリング】Claude Codeにルールを守らせながらHR SaaSを作ってみた](https://qiita.com/TakuyaMiyashita/items/6db498d6ac20fd5e2d22)
 - [AIに書かせたCSVエクスポートをCodeRabbitにレビューさせて、直すかどうかは自分で決めた](https://qiita.com/TakuyaMiyashita/items/4f027512a8e24cda5cc2)
 - そのほかの記事は [Qiita @TakuyaMiyashita](https://qiita.com/TakuyaMiyashita)
 
